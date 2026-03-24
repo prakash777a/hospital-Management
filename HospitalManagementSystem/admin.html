@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Dashboard - MediCore</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+        <div class="navbar container">
+            <h1>MediCore - Admin Portal</h1>
+            <nav>
+                <span id="welcomeMsg">Welcome, Admin</span>
+                <button id="logoutBtn" class="btn btn-secondary">Logout</button>
+            </nav>
+        </div>
+    </header>
+
+    <main class="dashboard container">
+        <aside class="sidebar">
+            <ul>
+                <li><a href="#" class="active" id="nav-dashboard">Dashboard Overview</a></li>
+                <li><a href="#" id="nav-doctors">Manage Doctors</a></li>
+                <li><a href="#" id="nav-patients">Manage Patients</a></li>
+                <li><a href="#" id="nav-appointments">All Appointments</a></li>
+            </ul>
+        </aside>
+
+        <section class="dashboard-content" id="main-content">
+            
+            <div id="overview-section">
+                <h2>Overview</h2>
+                <div class="stats-grid">
+                    <div class="card stat-card">
+                        <h3 id="totalDoctors">0</h3>
+                        <p>Doctors</p>
+                    </div>
+                    <div class="card stat-card">
+                        <h3 id="totalPatients">0</h3>
+                        <p>Patients</p>
+                    </div>
+                    <div class="card stat-card">
+                        <h3 id="totalAppointments">0</h3>
+                        <p>Appointments</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Manage Doctors Section -->
+            <div id="doctors-section" style="display: none;">
+                <h2>Manage Doctors</h2>
+                <div class="card form-card mb-4">
+                    <h3>Add New Doctor</h3>
+                    <form id="addDoctorForm">
+                        <div class="form-row">
+                            <input type="text" id="docName" placeholder="Full Name" required>
+                            <select id="docSpecialty" required>
+                                <option value="" disabled selected>Select Specialty</option>
+                                <option value="Cardiologist">Cardiologist</option>
+                                <option value="Pediatrician">Pediatrician</option>
+                                <option value="Neurologist">Neurologist</option>
+                                <option value="Orthopedist">Orthopedist</option>
+                                <option value="Dermatologist">Dermatologist</option>
+                                <option value="General Surgeon">General Surgeon</option>
+                                <option value="Psychiatrist">Psychiatrist</option>
+                                <option value="Dentist">Dentist</option>
+                                <option value="General Physician">General Physician</option>
+                            </select>
+                        </div>
+                        <div class="form-row mt-2">
+                            <input type="text" id="docUsername" placeholder="Username" required>
+                            <input type="password" id="docPassword" placeholder="Password" required>
+                        </div>
+                        <button type="submit" class="btn btn-primary mt-2">Add Doctor</button>
+                    </form>
+                </div>
+                <div class="card table-card">
+                    <table id="adminDoctorsTable">
+                        <thead>
+                            <tr>
+                                <th>Name</th>
+                                <th>Specialty</th>
+                                <th>Username</th>
+                                <th>Action</th>
+                            </tr>
+                        </thead>
+                        <tbody id="adminDoctorsBody"></tbody>
+                    </table>
+                </div>
+            </div>
+
+            <!-- Manage Patients Section -->
+            <div id="patients-section" style="display: none;">
+                <h2>Manage Patients</h2>
+                <div class="card table-card">
+                    <table id="adminPatientsTable">
+                        <thead>
+                            <tr>
+                                <th>Name</th>
+                                <th>Age</th>
+                                <th>Username</th>
+                                <th>Action</th>
+                            </tr>
+                        </thead>
+                        <tbody id="adminPatientsBody"></tbody>
+                    </table>
+                </div>
+            </div>
+
+            <!-- All Appointments Section -->
+            <div id="appointments-section" style="display: none;">
+                <h2>All Appointments</h2>
+                <div class="card table-card">
+                    <table id="adminAppointmentsTable">
+                        <thead>
+                            <tr>
+                                <th>Patient</th>
+                                <th>Doctor</th>
+                                <th>Date/Time</th>
+                                <th>Status</th>
+                                <th>Action</th>
+                            </tr>
+                        </thead>
+                        <tbody id="adminAppointmentsBody"></tbody>
+                    </table>
+                </div>
+            </div>
+
+        </section>
+    </main>
+
+    <script src="js/data.js"></script>
+    <script src="js/auth.js"></script>
+    <script src="js/admin.js"></script>
+</body>
+</html>

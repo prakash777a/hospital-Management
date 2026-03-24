@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hospital Management System</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+        <div class="navbar container">
+            <h1><a href="index.html">MediCore Hospital</a></h1>
+            <nav>
+                <a href="index.html">Home</a>
+                <a href="#services">Services</a>
+                <a href="#about">About</a>
+                <a href="login.html" class="btn btn-primary">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" fill="currentColor" viewBox="0 0 16 16" style="margin-right: 6px;">
+                      <path fill-rule="evenodd" d="M6 3.5a.5.5 0 0 1 .5-.5h8a.5.5 0 0 1 .5.5v9a.5.5 0 0 1-.5.5h-8a.5.5 0 0 1-.5-.5v-2a.5.5 0 0 0-1 0v2A1.5 1.5 0 0 0 6.5 14h8a1.5 1.5 0 0 0 1.5-1.5v-9A1.5 1.5 0 0 0 14.5 2h-8A1.5 1.5 0 0 0 5 3.5v2a.5.5 0 0 0 1 0v-2z"/>
+                      <path fill-rule="evenodd" d="M11.854 8.354a.5.5 0 0 0 0-.708l-3-3a.5.5 0 1 0-.708.708L10.293 7.5H1.5a.5.5 0 0 0 0 1h8.793l-2.147 2.146a.5.5 0 0 0 .708.708l3-3z"/>
+                    </svg>
+                    Login
+                </a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="hero">
+        <div class="hero-content container">
+            <h2>Welcome to MediCore Hospital</h2>
+            <p>Providing world-class healthcare with advanced medical technology and experienced professionals.</p>
+            <div class="hero-buttons">
+                <a href="login.html" class="btn btn-primary">Book an Appointment</a>
+            </div>
+        </div>
+    </main>
+
+    <section class="features container">
+        <div class="card feature-card">
+            <h3>Expert Doctors</h3>
+            <p>Our team consists of highly qualified and experienced medical professionals.</p>
+        </div>
+        <div class="card feature-card">
+            <h3>24/7 Support</h3>
+            <p>We provide round-the-clock emergency and medical support.</p>
+        </div>
+        <div class="card feature-card">
+            <h3>Modern Facilities</h3>
+            <p>Equipped with state-of-the-art medical technology for accurate diagnosis.</p>
+        </div>
+    </section>
+
+    <section id="services" class="container" style="margin-bottom: 5rem;">
+        <h2 style="color: var(--text-dark); margin-bottom: 2.5rem; font-size: 2.2rem; font-weight: 800; text-align: center; letter-spacing: -0.5px;">Our Specialized Services</h2>
+        <div class="services-scroller">
+            <div class="card stat-card scroller-item">
+                <div class="icon-circle" style="color: #ef4444;">❤️</div>
+                <h3>Cardiology</h3>
+                <p>Comprehensive heart care, advanced diagnostics, and surgical interventions.</p>
+            </div>
+            <div class="card stat-card scroller-item">
+                <div class="icon-circle" style="color: #10b981;">👶</div>
+                <h3>Pediatrics</h3>
+                <p>Friendly, specialized medical care and vaccination programs tailored for children.</p>
+            </div>
+            <div class="card stat-card scroller-item">
+                <div class="icon-circle" style="color: #6366f1;">🧠</div>
+                <h3>Neurology</h3>
+                <p>Expert care for brain, spine, and nervous system disorders.</p>
+            </div>
+            <div class="card stat-card scroller-item">
+                <div class="icon-circle" style="color: #f59e0b;">🦴</div>
+                <h3>Orthopedics</h3>
+                <p>Advanced treatments for bone, joint, and muscle conditions.</p>
+            </div>
+            <div class="card stat-card scroller-item">
+                <div class="icon-circle" style="color: #ec4899;">🧴</div>
+                <h3>Dermatology</h3>
+                <p>Comprehensive skincare, cosmetic, and medical dermatology services.</p>
+            </div>
+            <div class="card stat-card scroller-item">
+                <div class="icon-circle" style="color: #14b8a6;">🔪</div>
+                <h3>General Surgery</h3>
+                <p>State-of-the-art surgical procedures with minimizing recovery times.</p>
+            </div>
+            <div class="card stat-card scroller-item">
+                <div class="icon-circle" style="color: #8b5cf6;">🛋️</div>
+                <h3>Psychiatry</h3>
+                <p>Compassionate mental health care, therapy, and psychiatric support.</p>
+            </div>
+            <div class="card stat-card scroller-item">
+                <div class="icon-circle" style="color: #06b6d4;">🦷</div>
+                <h3>Dentistry</h3>
+                <p>Complete oral health checkups, cosmetic dentistry, and dental surgeries.</p>
+            </div>
+            <div class="card stat-card scroller-item">
+                <div class="icon-circle" style="color: var(--primary-color);">🩺</div>
+                <h3>General Physician</h3>
+                <p>Routine health check-ups, primary care, and chronic disease management.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="about" class="container" style="margin-bottom: 5rem; text-align: center;">
+        <h2 style="color: var(--text-dark); margin-bottom: 1.5rem; font-size: 2.2rem; font-weight: 800; letter-spacing: -0.5px;">About MediCore</h2>
+        <p style="max-width: 800px; margin: 0 auto; color: var(--text-muted); font-size: 1.1rem; line-height: 1.8;">
+            At MediCore Hospital, we believe that healthcare should be accessible, cutting-edge, and deeply compassionate. Founded on the principles of excellence in medical science and exceptional patient care, we have grown into a multi-specialty healthcare provider trusted by thousands. Our dedicated medical staff puts your well-being first.
+        </p>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 MediCore Hospital. All rights reserved.</p>
+    </footer>
+</body>
+</html>
